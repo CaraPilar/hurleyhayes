@@ -502,6 +502,10 @@ section h3 {
     background-color: #f2efea;
 }
 
+.reunion-to-do h2 {
+    margin-bottom: 1rem;
+}
+
 .reunion-to-do p {
     text-align: center;
 }
@@ -575,6 +579,12 @@ section h3 {
     padding: .5rem 2rem;
 }
 
+.event-info .rate {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
 .event-info .hotel-details {
     /* display: inline-block;
     width: auto;
@@ -646,22 +656,24 @@ section h3 {
 
 .fees table {
     width: 100%;
+    margin-bottom: 2rem;
 }
 
-.fees table td:first-child {
+
+/* .fees table td:first-child {
     width: 30%;
-}
+} */
 
 .fees table td:nth-child(2) {
     padding: 1rem;
+    padding: 0.5rem;
 }
 
 .fees table h3 {
     font-size: 18px;
 }
 
-.registration-steps,
-.payment-information {
+.registration-steps {
     text-align: center;
 }
 
@@ -669,14 +681,22 @@ section h3 {
     margin: 2rem 0;
 }
 
-.payment-information h4 {
-    font-size: 18px;
+.payment-information h3 {
+    text-align: center;
+    /* font-size: 18px; */
 }
 
-.fees .dues-raffle {
-    background-color: #eee4dd;
-    padding: 1rem;
-    border: 1px solid #A44200;
+.payment-information p {
+    text-align: center;
+}
+
+.payment-information table {
+    width: auto;
+    margin: auto
+}
+
+.deadlines h3 span {
+    color: #000;
 }
 
 
@@ -687,7 +707,8 @@ section h3 {
     /* opacity: .4; */
     padding: 1.6rem 0;
     margin: 0 0 2rem;
-    border-bottom: 1px solid #000;
+    /* border-bottom: 1px solid #000; */
+    border-bottom: 3px solid #A44200;
 }
 
 .day-schedule .heading span {
@@ -725,7 +746,6 @@ section h3 {
     padding: 10px;
     margin: 20px 0;
     border: 0;
-    border-left: 3px solid #A44200;
     border-radius: 5px;
 }
 
@@ -1061,6 +1081,17 @@ footer h3 {
     .fees table h3 {
         font-size: 22px;
     }
+    .fees-table {
+        display: flex;
+    }
+    .fees .fees-table h3 {
+        width: 30%;
+        margin: 0;
+    }
+    .fees .fees-table table {
+        width: 60%;
+        table-layout: fixed;
+    }
     .registration-steps .steps {
         display: flex;
     }
@@ -1068,14 +1099,14 @@ footer h3 {
         flex: 0 0 calc(33.333%);
         padding: 0 2rem;
     }
-    .payment-information .options {
+    /* .payment-information .options {
         display: flex;
         justify-content: space-between;
         text-align: center;
-    }
-    .payment-information .option {
+    } */
+    /* .payment-information .option {
         flex: 0 0 calc(33.333%);
-    }
+    } */
     .itinerary {
         background-position: right 90%;
         /* background-image: url(images/6.png); */
@@ -1094,6 +1125,9 @@ footer h3 {
     }
     .day-schedule.one-day-schedule {
         display: block;
+    }
+    .day-schedule .text {
+        border-left: 3px solid #A44200;
     }
     .things-to-do .card {
         flex: 0 0 calc(33.333% - 20px);
